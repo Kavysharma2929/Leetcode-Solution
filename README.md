@@ -78,6 +78,7 @@ This repository represents my ongoing **DSA learning and problem-solving journey
 | [0209-minimum-size-subarray-sum](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0213-house-robber-ii](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0213-house-robber-ii/) | Medium |
 | [0287-find-the-duplicate-number](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0287-find-the-duplicate-number/) | Medium |
+| [0322-coin-change](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0322-coin-change/) | Medium |
 | [0324-wiggle-sort-ii](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0324-wiggle-sort-ii/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0486-predict-the-winner](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0486-predict-the-winner/) | Medium |
@@ -293,6 +294,7 @@ This repository represents my ongoing **DSA learning and problem-solving journey
 | [0062-unique-paths](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0062-unique-paths/) | Medium |
 | [0198-house-robber](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0198-house-robber/) | Medium |
 | [0213-house-robber-ii](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0213-house-robber-ii/) | Medium |
+| [0322-coin-change](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0322-coin-change/) | Medium |
 | [0357-count-numbers-with-unique-digits](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0357-count-numbers-with-unique-digits/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0486-predict-the-winner](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0486-predict-the-winner/) | Medium |
@@ -387,6 +389,7 @@ This repository represents my ongoing **DSA learning and problem-solving journey
 | ------- | ------- |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0103-binary-tree-zigzag-level-order-traversal/) | Medium |
 | [0200-number-of-islands](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0200-number-of-islands/) | Medium |
+| [0322-coin-change](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0322-coin-change/) | Medium |
 | [0365-water-and-jug-problem](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0365-water-and-jug-problem/) | Medium |
 | [1302-deepest-leaves-sum](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/1302-deepest-leaves-sum/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
@@ -513,4 +516,12 @@ This repository represents my ongoing **DSA learning and problem-solving journey
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0200-number-of-islands/) | Medium |
+## Knapsack Problem
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0322-coin-change](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0322-coin-change/) | Medium |
+## Complete Knapsack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0322-coin-change](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0322-coin-change/) | Medium |
 <!---LeetCode Topics End-->
