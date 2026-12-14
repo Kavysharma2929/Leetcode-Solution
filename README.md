@@ -77,6 +77,7 @@ This repository represents my ongoing **DSA learning and problem-solving journey
 | [0200-number-of-islands](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0200-number-of-islands/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0213-house-robber-ii](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0213-house-robber-ii/) | Medium |
+| [0268-missing-number](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0268-missing-number/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0322-coin-change](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0322-coin-change/) | Medium |
 | [0324-wiggle-sort-ii](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0324-wiggle-sort-ii/) | Medium |
@@ -130,6 +131,7 @@ This repository represents my ongoing **DSA learning and problem-solving journey
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0268-missing-number](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0268-missing-number/) | Easy |
 | [0324-wiggle-sort-ii](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0324-wiggle-sort-ii/) | Medium |
 | [0561-array-partition](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0561-array-partition/) | Easy |
 | [0658-find-k-closest-elements](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0658-find-k-closest-elements/) | Medium |
@@ -151,6 +153,7 @@ This repository represents my ongoing **DSA learning and problem-solving journey
 | ------- | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0202-happy-number](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0202-happy-number/) | Easy |
+| [0268-missing-number](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0268-missing-number/) | Easy |
 | [0496-next-greater-element-i](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0496-next-greater-element-i/) | Easy |
 | [0525-contiguous-array](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0525-contiguous-array/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0560-subarray-sum-equals-k/) | Medium |
@@ -222,6 +225,7 @@ This repository represents my ongoing **DSA learning and problem-solving journey
 | [0150-evaluate-reverse-polish-notation](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0202-happy-number](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0202-happy-number/) | Easy |
 | [0223-rectangle-area](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0223-rectangle-area/) | Medium |
+| [0268-missing-number](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0268-missing-number/) | Easy |
 | [0357-count-numbers-with-unique-digits](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0357-count-numbers-with-unique-digits/) | Medium |
 | [0365-water-and-jug-problem](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0365-water-and-jug-problem/) | Medium |
 | [0390-elimination-game](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0390-elimination-game/) | Medium |
@@ -240,6 +244,7 @@ This repository represents my ongoing **DSA learning and problem-solving journey
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0137-single-number-ii](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0137-single-number-ii/) | Medium |
+| [0268-missing-number](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0268-missing-number/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0810-chalkboard-xor-game](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0810-chalkboard-xor-game/) | Hard |
 ## Brainteaser
@@ -330,6 +335,7 @@ This repository represents my ongoing **DSA learning and problem-solving journey
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+| [0268-missing-number](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0268-missing-number/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0658-find-k-closest-elements](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0658-find-k-closest-elements/) | Medium |
