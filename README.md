@@ -284,6 +284,7 @@ This repository represents my ongoing **DSA learning and problem-solving journey
 | ------- | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0023-merge-k-sorted-lists/) | Hard |
 | [0025-reverse-nodes-in-k-group](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0025-reverse-nodes-in-k-group/) | Hard |
+| [0206-reverse-linked-list](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0206-reverse-linked-list/) | Easy |
 | [0445-add-two-numbers-ii](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0445-add-two-numbers-ii/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
@@ -461,6 +462,7 @@ This repository represents my ongoing **DSA learning and problem-solving journey
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0025-reverse-nodes-in-k-group](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0025-reverse-nodes-in-k-group/) | Hard |
+| [0206-reverse-linked-list](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0206-reverse-linked-list/) | Easy |
 | [0390-elimination-game](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0390-elimination-game/) | Medium |
 | [0486-predict-the-winner](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0486-predict-the-winner/) | Medium |
 | [0509-fibonacci-number](https://github.com/Kavysharma2929/Leetcode-Solution/tree/main/0509-fibonacci-number/) | Easy |
